@@ -1,0 +1,8 @@
+__pycache__/
+*.pt
+*.ply
+*.mp4
+weights/
+data/
+outputs/
+ml-sharp/
